@@ -15,7 +15,7 @@ st.caption("Version 4 | Muhammed Lazim")
 @st.cache_data
 def load_data():
 
-    nova_mart = pd.read_csv(r"C:\Users\mhdlz\Project2_NovaMart_Streamlit\data\novamart_clean.csv")
+    nova_mart = pd.read_csv(r"data\novamart_clean.csv")
 
     rename_columns = {
         "region_y": "region",
