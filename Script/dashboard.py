@@ -2,6 +2,9 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
+from pathlib import Path
+
+DATA_DIR = Path().resolve().parent.parent / "data"
 
 st.set_page_config(
     page_title="NovaMart Dashboard",
@@ -15,7 +18,7 @@ st.caption("Version 4 | Muhammed Lazim")
 @st.cache_data
 def load_data():
 
-    nova_mart = pd.read_csv(r"data\novamart_clean.csv")
+    nova_mart = pd.read_csv(DATA_DIR / "novamart_clean.csv")
 
     rename_columns = {
         "region_y": "region",
